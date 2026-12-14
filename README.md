@@ -20,3 +20,20 @@ Requires USB debugging enabled on the phone. / 폰에서 USB 디버깅을 켜야
 - 첫 실행 때 adb(Google Android SDK Platform-Tools)와 scrcpy-server(Genymobile/scrcpy)를 공식 주소에서 `%LOCALAPPDATA%\usb_mirror` 로 내려받습니다. 해당 도구는 이 저장소 라이선스가 아니라 각자의 라이선스·약관을 따릅니다.
 - 빠진 파이썬 패키지를 pip로 설치하려 할 수 있습니다.
 - USB 디버깅은 PC에 폰에 대한 넓은 접근 권한을 줍니다. 신뢰하는 기기·PC에서만 사용하십시오.
+
+## Status / 상태
+
+- Not actively maintained. Issues and pull requests may not be answered.
+- Code was written with the help of AI tools. Tested only on a limited set of PCs.
+- Read the source before running, and use at your own risk.
+
+- 적극적으로 유지보수하지 않습니다. 이슈·PR에 응답하지 않을 수 있습니다.
+- 코드는 AI 도구를 활용해 작성했고, 일부 PC에서만 시험했습니다.
+- 실행 전 소스를 확인하고, 사용에 따른 책임은 사용자에게 있습니다.
+
+## License / 라이선스
+
+MIT — see [LICENSE](LICENSE). Provided "AS IS", without warranty of any kind.
+MIT 라이선스. 어떠한 보증 없이 "있는 그대로(AS IS)" 제공됩니다.
+
+Part of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation). Originally published in [sjw0328/archive](https://github.com/sjw0328/archive).
